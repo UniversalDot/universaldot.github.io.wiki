@@ -19,3 +19,5 @@ Ideally, you will have...
 * Contract type: full-time contractor / full time employee
 * Salary: Competitive day rate, plus bonuses and career growth
 * Location: Remote
+
+Apply via: info@universaldot.foundation
