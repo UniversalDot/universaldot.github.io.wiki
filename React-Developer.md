@@ -1,15 +1,16 @@
 ## About the job
-We are looking for a Full-Stack Typescript developer, with strong front-end skills. Namely React/Typescript/Next.js
+We are looking for a React developer, with strong front-end skills. Namely React/Typescript/Polkadot JS API
 
 ### About you
 Ideally you will have...
 
 * 4 + years experience working with Typescript and React.
-* Experience working with Next.js and Node.js.
+* Experience working with Node.js.
 * Experience in building high-performance web applications.
-* CSS best practices and CSS in JS approach (Chakra-UI, Fela, Glamor, etc).
+* CSS best practices and CSS in JS approach (SCSS, SemanticUI, MaterialDesign, etc).
 * Excellent communication skills, solid work ethic, and a strong desire to write efficient, scalable, and clean code.
 * Experience working in a high-paced environment.
+
 ### Nice to have
 
 * SemanticUI, Material Design
