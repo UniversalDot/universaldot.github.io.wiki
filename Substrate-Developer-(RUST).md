@@ -1,3 +1,9 @@
+## About the Company
+
+In the past, people have created organizations and corporations by obtaining legal status from a government or a state. In the future, organizations and corporations will be created digitally and will have global instead of local reach.
+
+UNIVERSALDOT Foundation provides the needed infrastructure for people to organize themselves by creating digital software solutions. We enable the creation of a new digital future.
+
 ## About the Job
 
 We are looking for a Rust developer with an understanding of, or willingness to learn about, blockchains.
