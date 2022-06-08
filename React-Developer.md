@@ -4,8 +4,8 @@ We are looking for a React developer, with strong front-end skills. Namely React
 ### About you
 Ideally you will have...
 
-* 4 + years experience working with Typescript and React.
-* Experience working with Node.js.
+* 4 + years of experience working with Typescript and React.
+* Experience with Redux
 * Experience in building high-performance web applications.
 * CSS best practices and CSS in JS approach (SCSS, SemanticUI, MaterialDesign, etc).
 * Excellent communication skills, solid work ethic, and a strong desire to write efficient, scalable, and clean code.
@@ -15,6 +15,7 @@ Ideally you will have...
 
 * SemanticUI, Material Design
 * Familiarity with Polkadot stack (Substrate, Polkadot blockchain)
+* Familiarity with Tensorflow
 * Polkadot JS API
 * Solidity / Rust / Ink!
 
